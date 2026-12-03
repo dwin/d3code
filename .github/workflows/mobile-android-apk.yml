@@ -8,9 +8,6 @@ name: Mobile Android APK
 # instead of chaining off mobile-eas-production.yml; runs with nothing new exit
 # early.
 on:
-  schedule:
-    # Avoid minute zero, when GitHub scheduled jobs are busiest.
-    - cron: "23 * * * *"
   workflow_dispatch:
 
 concurrency:
